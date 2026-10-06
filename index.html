@@ -1,270 +1,1262 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Canva Pro 1 Bulan - Official Store</title>
-    <!-- Tailwind CSS CDN -->
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Font -->
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
+
         .canva-gradient {
             background: linear-gradient(135deg, #00C4CC 0%, #7D2AE8 100%);
         }
+
+        .review-card {
+            transition: all 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+        }
     </style>
 </head>
+
 <body class="bg-gray-50 text-gray-800 pb-24 md:pb-12">
 
-    <!-- Header / Navbar -->
+    <!-- ================= HEADER ================= -->
     <header class="sticky top-0 z-40 bg-white shadow-sm border-b border-gray-100">
         <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+
             <div class="flex items-center space-x-3">
-                <div class="canva-gradient w-10 h-10 rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-md">
+
+                <div class="canva-gradient w-10 h-10 rounded-xl
+                            flex items-center justify-center text-white
+                            font-bold text-xl shadow-md">
                     C
                 </div>
+
                 <div>
-                    <h1 class="font-bold text-lg leading-tight">SNDX DESIGN - Canva Pro</h1>
+                    <h1 class="font-bold text-lg leading-tight">
+                        SNDX DESIGN - Canva Pro
+                    </h1>
+
                     <p class="text-xs text-emerald-600 font-medium flex items-center gap-1">
-                        <i class="fa-solid fa-circle-check"></i> Garansi Resmi & Akun Lengkap
+                        <i class="fa-solid fa-circle-check"></i>
+                        Garansi Resmi & Akun Lengkap
                     </p>
                 </div>
+
             </div>
-            <div class="bg-purple-50 text-purple-700 px-3 py-1 rounded-full text-xs font-semibold border border-purple-200">
-                <i class="fa-solid fa-bolt text-yellow-500 mr-1"></i> Flash Sale
+
+            <div class="bg-purple-50 text-purple-700 px-3 py-1
+                        rounded-full text-xs font-semibold border border-purple-200">
+
+                <i class="fa-solid fa-bolt text-yellow-500 mr-1"></i>
+                Flash Sale
+
             </div>
+
         </div>
     </header>
 
-    <!-- Main Container -->
-    <main class="max-w-4xl mx-auto px-4 py-6 grid grid-cols-1 md:grid-cols-12 gap-8">
-        
-        <!-- Left Column: Product Image & Badges -->
-        <div class="md:col-span-5 space-y-4">
-            <div class="relative bg-white rounded-2xl p-4 border border-gray-100 shadow-sm overflow-hidden">
-                <span class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-2.5 py-1 rounded-md shadow">
-                    HARGA BULAN OKTOBER
-                </span>
-                <img src="logo.jpg" 
-                     alt="Canva Pro Premium" 
-                     class="w-full h-64 md:h-80 object-cover rounded-xl">
+
+    <!-- ================= MAIN PRODUCT ================= -->
+
+    <main class="max-w-4xl mx-auto px-4 py-6">
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+
+            <!-- ================= LEFT COLUMN ================= -->
+
+            <div class="md:col-span-5 space-y-4">
+
+                <!-- Product Image -->
+
+                <div class="relative bg-white rounded-2xl p-4
+                            border border-gray-100 shadow-sm overflow-hidden">
+
+                    <span class="absolute top-4 left-4 bg-red-500
+                                 text-white text-xs font-bold px-2.5 py-1
+                                 rounded-md shadow">
+
+                        HARGA BULAN OKTOBER
+
+                    </span>
+
+                    <img src="logo.jpg"
+                         alt="Canva Pro Premium"
+                         class="w-full h-64 md:h-80 object-cover rounded-xl">
+
+                </div>
+
+
+                <!-- Features -->
+
+                <div class="bg-white p-5 rounded-2xl
+                            border border-gray-100 shadow-sm space-y-3">
+
+                    <h3 class="font-bold text-gray-900 text-sm
+                               border-b border-gray-100 pb-2">
+
+                        <i class="fa-solid fa-crown text-amber-500 mr-1.5"></i>
+
+                        Keuntungan Canva Pro 1 Bulan
+
+                    </h3>
+
+                    <ul class="text-xs space-y-2 text-gray-600">
+
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-check text-emerald-500 mr-2"></i>
+                            Akses 100+ juta foto, elemen & font premium
+                        </li>
+
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-check text-emerald-500 mr-2"></i>
+                            Hapus Background Foto otomatis
+                        </li>
+
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-check text-emerald-500 mr-2"></i>
+                            Brand Kit & Template Eksklusif
+                        </li>
+
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-check text-emerald-500 mr-2"></i>
+                            Fitur AI Magic Studio & Resize Desain
+                        </li>
+
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-check text-emerald-500 mr-2"></i>
+                            Storage Cloud 1TB
+                        </li>
+
+                    </ul>
+
+                </div>
+
             </div>
 
-            <!-- Features Info Box -->
-            <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm space-y-3">
-                <h3 class="font-bold text-gray-900 text-sm border-b border-gray-100 pb-2">
-                    <i class="fa-solid fa-crown text-amber-500 mr-1.5"></i> Keuntungan Canva Pro 1 Bulan
-                </h3>
-                <ul class="text-xs space-y-2 text-gray-600">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2"></i> Akses 100+ juta foto, elemen & font premium</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2"></i> Hapus Background Foto otomatis (Magic Eraser)</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2"></i> Brand Kit & Template Eksklusif</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2"></i> Fitur AI Magic Studio & Resize Desain</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2"></i> Storage Cloud 1TB</li>
-                </ul>
-            </div>
-        </div>
 
-        <!-- Right Column: Product Details & Variant Selection -->
-        <div class="md:col-span-7 space-y-6">
-            
-            <!-- Countdown Banner (7 Hari) -->
-            <div class="bg-gradient-to-r from-red-500 to-rose-600 rounded-2xl p-4 text-white shadow-md flex items-center justify-between">
-                <div>
-                    <p class="text-xs uppercase font-semibold tracking-wider text-red-100">HARGA SPECIAL BULAN OKTOBER</p>
-                </div>
-                <div class="text-right">
-                    <span class="text-xs bg-white/20 px-2 py-1 rounded text-white font-medium">Stok Tersisa: <strong class="text-yellow-300">100+ Pcs</strong></span>
-                </div>
-            </div>
+            <!-- ================= RIGHT COLUMN ================= -->
 
-            <!-- Product Header -->
-            <div>
-                <h2 class="text-2xl font-extrabold text-gray-900 leading-snug">
-                    Langganan Canva Pro 1 Bulan Full Garansi & Fitur Premium Unlocked
-                </h2>
-                <div class="flex items-center space-x-2 mt-2">
-                    <div class="flex text-amber-400 text-xs">
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-                    <span class="text-xs text-gray-500 font-medium">5.0 (1.500+ Terjual)</span>
-                </div>
-            </div>
+            <div class="md:col-span-7 space-y-6">
 
-            <!-- Pricing Box -->
-            <div class="bg-purple-50/70 p-4 rounded-2xl border border-purple-100 flex items-baseline justify-between">
-                <div>
-                    <span class="text-xs text-gray-500 block">Harga Normal</span>
-                    <span id="original-price" class="text-sm text-gray-400 line-through font-semibold">Rp 30.000</span>
-                </div>
-                <div class="text-right">
-                    <span class="text-xs text-purple-700 font-bold bg-purple-100 px-2 py-0.5 rounded mr-1" id="discount-badge">Hemat 83%</span>
-                    <span id="current-price" class="text-3xl font-black text-purple-700">Rp 5.000</span>
-                </div>
-            </div>
+                <!-- Countdown -->
 
-            <!-- Variant Options -->
-            <div class="space-y-3">
-                <label class="block text-sm font-bold text-gray-900">
-                    Pilih Varian Paket:
-                </label>
-                <div class="grid grid-cols-1 gap-2.5" id="variant-container">
-                    
-                    <!-- Variant 1 -->
-                    <button onclick="selectVariant(this, 5000, 75000, 'Team Invite (Email Sendiri)', 'Akses via undangan ke email pribadi Anda.')" 
-                            class="variant-card text-left p-3.5 border-2 border-purple-600 bg-purple-50/40 rounded-xl relative flex items-center justify-between transition-all">
+                <div class="bg-gradient-to-r from-red-500 to-rose-600
+                            rounded-2xl p-4 text-white shadow-md">
+
+                    <div class="flex items-center justify-between">
+
                         <div>
-                            <p class="font-bold text-sm text-gray-900">Team Member (Email Sendiri)</p>
-                            <p class="text-xs text-gray-500 mt-0.5">Gabung via invite ke email pribadi kamu</p>
+                            <p class="text-xs uppercase font-semibold
+                                      tracking-wider text-red-100">
+
+                                HARGA SPECIAL BULAN OKTOBER
+
+                            </p>
+
+                            <p class="text-xl font-black mt-1">
+                                PROMO TERBATAS
+                            </p>
                         </div>
+
                         <div class="text-right">
-                            <span class="font-black text-purple-700 text-base">Rp 5.000</span>
-                            <span class="text-[10px] block text-emerald-600 font-semibold">Garansi 30 Hari</span>
+
+                            <span class="text-xs bg-white/20 px-2 py-1
+                                         rounded text-white font-medium">
+
+                                Stok Tersisa:
+                                <strong class="text-yellow-300">
+                                    100+ Pcs
+                                </strong>
+
+                            </span>
+
+                            <p id="countdown"
+                               class="font-bold text-sm mt-2">
+                                07 Hari 00 : 00 : 00
+                            </p>
+
                         </div>
-                    </button>
+
+                    </div>
 
                 </div>
-            </div>
 
-            <!-- Customer Data Form -->
-            <div class="bg-gray-100/70 p-4 rounded-2xl space-y-3">
-                <h4 class="font-bold text-xs uppercase tracking-wider text-gray-600">Data Pemesanan</h4>
+
+                <!-- Product Header -->
+
                 <div>
-                    <label class="block text-xs font-semibold text-gray-700 mb-1">Nama Lengkap / Panggilan</label>
-                    <input type="text" id="cust-name" placeholder="Contoh: Budi Santoso" class="w-full px-3 py-2 text-sm bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
-                </div>
-                <div>
-                    <label class="block text-xs font-semibold text-gray-700 mb-1">Email Canva (Untuk Varian Invite Team)</label>
-                    <input type="email" id="cust-email" placeholder="Contoh: budi@gmail.com" class="w-full px-3 py-2 text-sm bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
-                </div>
-                <div>
-                    <label class="block text-xs font-semibold text-gray-700 mb-1">Metode Pembayaran Preference</label>
-                    <select id="payment-method" class="w-full px-3 py-2 text-sm bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
-                        <option value="DANA">DANA</option>
-                        <option value="GoPay">GoPay</option>
-                        <option value="SeaBank">SeaBank</option>
-                    </select>
-                </div>
-            </div>
 
-            <!-- Action Button -->
-            <button onclick="processOrder()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white py-4 rounded-2xl font-extrabold text-base shadow-lg hover:shadow-emerald-200 transition-all flex items-center justify-center space-x-2">
-                <i class="fa-brands fa-whatsapp text-xl"></i>
-                <span>Beli Sekarang via WhatsApp</span>
-            </button>
+                    <h2 class="text-2xl font-extrabold
+                               text-gray-900 leading-snug">
 
-            <!-- Trust Badges -->
-            <div class="grid grid-cols-3 gap-2 text-center text-[11px] text-gray-500 pt-2">
-                <div class="p-2 bg-white rounded-xl border border-gray-100">
-                    <i class="fa-solid fa-bolt text-amber-500 mb-1 text-sm block"></i> Proses 1-5 Menit
+                        Langganan Canva Pro 1 Bulan
+                        Full Garansi & Fitur Premium Unlocked
+
+                    </h2>
+
+                    <div class="flex items-center space-x-2 mt-2">
+
+                        <div class="flex text-amber-400 text-xs">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span class="text-xs text-gray-500 font-medium">
+                            5.0 (1.500+ Terjual)
+                        </span>
+
+                    </div>
+
                 </div>
-                <div class="p-2 bg-white rounded-xl border border-gray-100">
-                    <i class="fa-solid fa-shield-halved text-blue-500 mb-1 text-sm block"></i> Garansi Full 30 Hari
+
+
+                <!-- PRICE -->
+
+                <div class="bg-purple-50/70 p-4 rounded-2xl
+                            border border-purple-100
+                            flex items-baseline justify-between">
+
+                    <div>
+
+                        <span class="text-xs text-gray-500 block">
+                            Harga Normal
+                        </span>
+
+                        <span id="original-price"
+                              class="text-sm text-gray-400
+                                     line-through font-semibold">
+
+                            Rp 30.000
+
+                        </span>
+
+                    </div>
+
+                    <div class="text-right">
+
+                        <span id="discount-badge"
+                              class="text-xs text-purple-700 font-bold
+                                     bg-purple-100 px-2 py-0.5 rounded mr-1">
+
+                            Hemat 83%
+
+                        </span>
+
+                        <span id="current-price"
+                              class="text-3xl font-black text-purple-700">
+
+                            Rp 5.000
+
+                        </span>
+
+                    </div>
+
                 </div>
-                <div class="p-2 bg-white rounded-xl border border-gray-100">
-                    <i class="fa-solid fa-headset text-purple-500 mb-1 text-sm block"></i> CS Fast Respon
+
+
+                <!-- VARIANT -->
+
+                <div class="space-y-3">
+
+                    <label class="block text-sm font-bold text-gray-900">
+                        Pilih Varian Paket:
+                    </label>
+
+                    <div class="grid grid-cols-1 gap-2.5"
+                         id="variant-container">
+
+                        <button
+                            onclick="selectVariant(this, 5000, 30000, 'Team Member (Email Sendiri)', 'Gabung via invite ke email pribadi kamu')"
+                            class="variant-card text-left p-3.5
+                                   border-2 border-purple-600
+                                   bg-purple-50/40 rounded-xl
+                                   relative flex items-center
+                                   justify-between transition-all">
+
+                            <div>
+
+                                <p class="font-bold text-sm text-gray-900">
+                                    Team Member (Email Sendiri)
+                                </p>
+
+                                <p class="text-xs text-gray-500 mt-0.5">
+                                    Gabung via invite ke email pribadi kamu
+                                </p>
+
+                            </div>
+
+                            <div class="text-right">
+
+                                <span class="font-black text-purple-700 text-base">
+                                    Rp 5.000
+                                </span>
+
+                                <span class="text-[10px] block
+                                             text-emerald-600 font-semibold">
+
+                                    Garansi 30 Hari
+
+                                </span>
+
+                            </div>
+
+                        </button>
+
+                    </div>
+
                 </div>
+
+
+                <!-- CUSTOMER FORM -->
+
+                <div class="bg-gray-100/70 p-4 rounded-2xl space-y-3">
+
+                    <h4 class="font-bold text-xs uppercase
+                               tracking-wider text-gray-600">
+
+                        Data Pemesanan
+
+                    </h4>
+
+                    <div>
+
+                        <label class="block text-xs font-semibold
+                                      text-gray-700 mb-1">
+
+                            Nama Lengkap / Panggilan
+
+                        </label>
+
+                        <input type="text"
+                               id="cust-name"
+                               placeholder="Contoh: Budi Santoso"
+                               class="w-full px-3 py-2 text-sm bg-white
+                                      border border-gray-200 rounded-lg
+                                      focus:outline-none
+                                      focus:ring-2 focus:ring-purple-500">
+
+                    </div>
+
+
+                    <div>
+
+                        <label class="block text-xs font-semibold
+                                      text-gray-700 mb-1">
+
+                            Email Canva
+
+                        </label>
+
+                        <input type="email"
+                               id="cust-email"
+                               placeholder="Contoh: budi@gmail.com"
+                               class="w-full px-3 py-2 text-sm bg-white
+                                      border border-gray-200 rounded-lg
+                                      focus:outline-none
+                                      focus:ring-2 focus:ring-purple-500">
+
+                    </div>
+
+
+                    <div>
+
+                        <label class="block text-xs font-semibold
+                                      text-gray-700 mb-1">
+
+                            Metode Pembayaran
+
+                        </label>
+
+                        <select id="payment-method"
+                                class="w-full px-3 py-2 text-sm bg-white
+                                       border border-gray-200 rounded-lg
+                                       focus:outline-none
+                                       focus:ring-2 focus:ring-purple-500">
+
+                            <option value="DANA">DANA</option>
+                            <option value="GoPay">GoPay</option>
+                            <option value="SeaBank">SeaBank</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BUY BUTTON -->
+
+                <button onclick="processOrder()"
+                        class="w-full bg-emerald-500
+                               hover:bg-emerald-600
+                               text-white py-4 rounded-2xl
+                               font-extrabold text-base shadow-lg
+                               hover:shadow-emerald-200
+                               transition-all flex items-center
+                               justify-center space-x-2">
+
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+
+                    <span>
+                        Beli Sekarang via WhatsApp
+                    </span>
+
+                </button>
+
+
+                <!-- TRUST BADGES -->
+
+                <div class="grid grid-cols-3 gap-2 text-center
+                            text-[11px] text-gray-500 pt-2">
+
+                    <div class="p-2 bg-white rounded-xl border
+                                border-gray-100">
+
+                        <i class="fa-solid fa-bolt text-amber-500
+                                  mb-1 text-sm block"></i>
+
+                        Proses 1-5 Menit
+
+                    </div>
+
+                    <div class="p-2 bg-white rounded-xl border
+                                border-gray-100">
+
+                        <i class="fa-solid fa-shield-halved
+                                  text-blue-500 mb-1 text-sm block"></i>
+
+                        Garansi Full 30 Hari
+
+                    </div>
+
+                    <div class="p-2 bg-white rounded-xl border
+                                border-gray-100">
+
+                        <i class="fa-solid fa-headset
+                                  text-purple-500 mb-1 text-sm block"></i>
+
+                        CS Fast Respon
+
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
+
+
+        <!-- ================================================= -->
+        <!--                FITUR ULASAN                        -->
+        <!-- ================================================= -->
+
+        <section class="mt-10">
+
+            <div class="bg-white rounded-3xl
+                        border border-gray-100
+                        shadow-sm p-5 md:p-7">
+
+                <!-- REVIEW HEADER -->
+
+                <div class="flex flex-col md:flex-row
+                            md:items-center
+                            md:justify-between gap-4
+                            border-b border-gray-100 pb-5">
+
+                    <div>
+
+                        <h2 class="text-xl md:text-2xl
+                                   font-extrabold text-gray-900">
+
+                            Ulasan Konsumen
+
+                        </h2>
+
+                        <p class="text-sm text-gray-500 mt-1">
+
+                            Pengalaman konsumen setelah menggunakan
+                            Canva Pro
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- Rating -->
+
+                    <div class="flex items-center gap-3">
+
+                        <div class="text-center">
+
+                            <div class="text-3xl font-black text-gray-900">
+                                5.0
+                            </div>
+
+                            <div class="flex text-amber-400 text-sm">
+
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+
+                            </div>
+
+                            <p class="text-[11px] text-gray-400 mt-1">
+                                10 Ulasan
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REVIEW LIST -->
+
+                <div id="review-list"
+                     class="grid grid-cols-1 md:grid-cols-2
+                            gap-4 mt-6">
+
+
+                    <!-- REVIEW 1 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center
+                                    justify-between">
+
+                            <div class="flex items-center gap-3">
+
+                                <div class="w-10 h-10 rounded-full
+                                            bg-purple-600 text-white
+                                            flex items-center justify-center
+                                            font-bold">
+
+                                    AR
+
+                                </div>
+
+                                <div>
+
+                                    <h3 class="font-bold text-sm">
+                                        Ahmad Rizky
+                                    </h3>
+
+                                    <p class="text-[11px] text-gray-400">
+                                        Pembeli Terverifikasi
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <span class="text-[10px] text-gray-400">
+                                2 hari lalu
+                            </span>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Pelayanannya cepat banget. Setelah pembayaran
+                            langsung dikirim invite Canva ke email saya.
+                            Sejauh ini aman dan bisa dipakai dengan lancar.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 2 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center justify-between">
+
+                            <div class="flex items-center gap-3">
+
+                                <div class="w-10 h-10 rounded-full
+                                            bg-pink-500 text-white
+                                            flex items-center justify-center
+                                            font-bold">
+                                    NS
+                                </div>
+
+                                <div>
+
+                                    <h3 class="font-bold text-sm">
+                                        Nabila Sari
+                                    </h3>
+
+                                    <p class="text-[11px] text-gray-400">
+                                        Pembeli Terverifikasi
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <span class="text-[10px] text-gray-400">
+                                3 hari lalu
+                            </span>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Cocok banget buat mahasiswa yang sering bikin
+                            desain tugas dan presentasi. Harga murah dan
+                            prosesnya juga gampang.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 3 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-blue-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                FA
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Fajar Aditya
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Mantap, fitur premium Canva langsung aktif.
+                            Saya pakai untuk desain poster dan video.
+                            Tidak ada kendala selama pemakaian.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 4 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-emerald-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                DP
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Dinda Putri
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Admin ramah dan responnya cepat. Awalnya saya
+                            sempat bingung cara masuknya, tapi langsung
+                            dibantu sampai berhasil.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 5 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-orange-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                RA
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Raka Akbar
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Sudah beberapa kali beli di sini dan prosesnya
+                            selalu cepat. Canva Pro sangat membantu buat
+                            kebutuhan desain saya.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 6 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-indigo-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                SA
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Siti Aulia
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Harga bersahabat untuk mahasiswa. Template
+                            premium yang sebelumnya terkunci sekarang
+                            bisa saya gunakan.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 7 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-cyan-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                MR
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Muhammad Rafi
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Prosesnya tidak ribet. Tinggal kirim email,
+                            pembayaran, lalu langsung dapat akses.
+                            Recommended.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 8 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-red-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                YA
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Yuni Anggraini
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Saya gunakan untuk membuat konten Instagram.
+                            Banyak fitur yang sebelumnya tidak bisa dipakai,
+                            sekarang semuanya tersedia.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 9 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-yellow-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                IF
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Ilham Fauzi
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Worth it banget dengan harga segini. Saya
+                            mahasiswa dan sangat terbantu untuk mengerjakan
+                            desain tugas kuliah.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REVIEW 10 -->
+
+                    <div class="review-card bg-gray-50
+                                rounded-2xl p-4 border
+                                border-gray-100">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-10 h-10 rounded-full
+                                        bg-violet-500 text-white
+                                        flex items-center justify-center
+                                        font-bold">
+                                AM
+                            </div>
+
+                            <div>
+
+                                <h3 class="font-bold text-sm">
+                                    Andi Maulana
+                                </h3>
+
+                                <p class="text-[11px] text-gray-400">
+                                    Pembeli Terverifikasi
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex text-amber-400 text-xs mt-3">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+                            Pelayanan cepat dan admin responsif. Akun
+                            langsung bisa digunakan setelah proses selesai.
+                            Terima kasih SNDX DESIGN.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REVIEW FOOTER -->
+
+                <div class="mt-6 pt-5 border-t border-gray-100
+                            text-center">
+
+                    <p class="text-xs text-gray-400">
+
+                        <i class="fa-solid fa-shield-check text-emerald-500 mr-1"></i>
+
+                        Ulasan dari konsumen Canva Pro
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <!-- JavaScript Logic -->
+
+    <!-- ================= JAVASCRIPT ================= -->
+
     <script>
-        // Store seller whatsapp number (Ganti dengan nomor WhatsApp kamu tanpa angka 0 / tanda +)
-        const SELLER_PHONE = "62895808122666"; 
 
-        // State default
+        // Nomor WhatsApp penjual
+        const SELLER_PHONE = "62895808122666";
+
+
+        // ================= VARIANT =================
+
         let selectedVariantName = "Team Member (Email Sendiri)";
-        let selectedPrice = 5.000;
-        let selectedOriginalPrice = 30.000;
 
-        function selectVariant(element, price, originalPrice, variantName, desc) {
-            // Unselect all variants
-            const allVariants = document.querySelectorAll('.variant-card');
+        let selectedPrice = 5000;
+
+        let selectedOriginalPrice = 30000;
+
+
+        function selectVariant(
+            element,
+            price,
+            originalPrice,
+            variantName,
+            desc
+        ) {
+
+            // Hilangkan pilihan sebelumnya
+
+            const allVariants =
+                document.querySelectorAll('.variant-card');
+
             allVariants.forEach(card => {
-                card.classList.remove('border-purple-600', 'bg-purple-50/40');
+
+                card.classList.remove(
+                    'border-purple-600',
+                    'bg-purple-50/40'
+                );
+
                 card.classList.add('border-gray-200');
+
             });
 
-            // Select active variant
-            element.classList.remove('border-gray-200');
-            element.classList.add('border-purple-600', 'bg-purple-50/40');
 
-            // Update state
+            // Aktifkan pilihan
+
+            element.classList.remove('border-gray-200');
+
+            element.classList.add(
+                'border-purple-600',
+                'bg-purple-50/40'
+            );
+
+
+            // Update data
+
             selectedPrice = price;
+
             selectedOriginalPrice = originalPrice;
+
             selectedVariantName = variantName;
 
-            // Update UI Price
-            document.getElementById('current-price').innerText = `Rp ${price.toLocaleString('id-ID')}`;
-            document.getElementById('original-price').innerText = `Rp ${originalPrice.toLocaleString('id-ID')}`;
 
-            // Calculate & Update Discount Badge
-            const discountPercent = Math.round(((originalPrice - price) / originalPrice) * 100);
-            document.getElementById('discount-badge').innerText = `Hemat ${discountPercent}%`;
+            // Update harga
+
+            document.getElementById(
+                'current-price'
+            ).innerText =
+                `Rp ${price.toLocaleString('id-ID')}`;
+
+
+            document.getElementById(
+                'original-price'
+            ).innerText =
+                `Rp ${originalPrice.toLocaleString('id-ID')}`;
+
+
+            // Hitung diskon
+
+            const discountPercent =
+                Math.round(
+                    ((originalPrice - price) /
+                    originalPrice) * 100
+                );
+
+
+            document.getElementById(
+                'discount-badge'
+            ).innerText =
+                `Hemat ${discountPercent}%`;
+
         }
+
+
+        // ================= ORDER =================
 
         function processOrder() {
-            const name = document.getElementById('cust-name').value.trim();
-            const email = document.getElementById('cust-email').value.trim();
-            const payment = document.getElementById('payment-method').value;
+
+            const name =
+                document.getElementById(
+                    'cust-name'
+                ).value.trim();
+
+
+            const email =
+                document.getElementById(
+                    'cust-email'
+                ).value.trim();
+
+
+            const payment =
+                document.getElementById(
+                    'payment-method'
+                ).value;
+
 
             if (!name) {
-                alert('Silakan masukkan nama Anda terlebih dahulu.');
+
+                alert(
+                    'Silakan masukkan nama Anda terlebih dahulu.'
+                );
+
                 return;
+
             }
 
-            // Text Template for WhatsApp
-            let message = `Halo Kak, Saya mau beli *Canva Pro 1 Bulan* 🔥\n\n`;
-            message += `📌 *Detail Pesanan:*\n`;
-            message += `• Varian: *${selectedVariantName}*\n`;
-            message += `• Total Harga: *Rp ${selectedPrice.toLocaleString('id-ID')}*\n`;
-            message += `• Metode Pembayaran: *${payment}*\n\n`;
-            message += `👤 *Data Pembeli:*\n`;
-            message += `• Nama: ${name}\n`;
+
+            let message =
+                `Halo Kak, Saya mau beli *Canva Pro 1 Bulan* 🔥\n\n`;
+
+
+            message +=
+                `📌 *Detail Pesanan:*\n`;
+
+            message +=
+                `• Varian: *${selectedVariantName}*\n`;
+
+            message +=
+                `• Total Harga: *Rp ${selectedPrice.toLocaleString('id-ID')}*\n`;
+
+            message +=
+                `• Metode Pembayaran: *${payment}*\n\n`;
+
+
+            message +=
+                `👤 *Data Pembeli:*\n`;
+
+            message +=
+                `• Nama: ${name}\n`;
+
+
             if (email) {
-                message += `• Email Canva: ${email}\n`;
-            }
-            message += `\nMohon diinfokan nomor rekening / QRIS untuk pembayarannya ya kak. Terima kasih!`;
 
-            // Open WhatsApp
-            const encodedMessage = encodeURIComponent(message);
-            const waUrl = `https://wa.me/${SELLER_PHONE}?text=${encodedMessage}`;
-            window.open(waUrl, '_blank');
+                message +=
+                    `• Email Canva: ${email}\n`;
+
+            }
+
+
+            message +=
+                `\nMohon diinfokan nomor rekening / QRIS untuk pembayarannya ya kak. Terima kasih!`;
+
+
+            const encodedMessage =
+                encodeURIComponent(message);
+
+
+            const waUrl =
+                `https://wa.me/${SELLER_PHONE}?text=${encodedMessage}`;
+
+
+            window.open(
+                waUrl,
+                '_blank'
+            );
+
         }
 
-        // Timer Diskon Terbatas (Countdown Timer 7 Hari)
+
+        // ================= COUNTDOWN =================
+
         function startCountdown() {
-            // Set durasi 7 hari dalam detik (7 * 24 * 60 * 60)
-            let timeInSeconds = 7 * 24 * 60 * 60; 
-            const countdownEl = document.getElementById('countdown');
+
+            let timeInSeconds =
+                7 * 24 * 60 * 60;
+
+
+            const countdownEl =
+                document.getElementById(
+                    'countdown'
+                );
+
 
             setInterval(() => {
+
                 if (timeInSeconds <= 0) {
-                    timeInSeconds = 7 * 24 * 60 * 60; // Reset jika habis
+
+                    timeInSeconds =
+                        7 * 24 * 60 * 60;
+
                 }
+
+
                 timeInSeconds--;
 
-                const days = Math.floor(timeInSeconds / (24 * 3600));
-                const hours = Math.floor((timeInSeconds % (24 * 3600)) / 3600);
-                const minutes = Math.floor((timeInSeconds % 3600) / 60);
-                const seconds = timeInSeconds % 60;
 
-                countdownEl.innerText = `${String(days).padStart(2, '0')} Hari ${String(hours).padStart(2, '0')} : ${String(minutes).padStart(2, '0')} : ${String(seconds).padStart(2, '0')}`;
+                const days =
+                    Math.floor(
+                        timeInSeconds /
+                        (24 * 3600)
+                    );
+
+
+                const hours =
+                    Math.floor(
+                        (timeInSeconds %
+                        (24 * 3600)) / 3600
+                    );
+
+
+                const minutes =
+                    Math.floor(
+                        (timeInSeconds %
+                        3600) / 60
+                    );
+
+
+                const seconds =
+                    timeInSeconds % 60;
+
+
+                countdownEl.innerText =
+                    `${String(days).padStart(2, '0')} Hari ` +
+                    `${String(hours).padStart(2, '0')} : ` +
+                    `${String(minutes).padStart(2, '0')} : ` +
+                    `${String(seconds).padStart(2, '0')}`;
+
             }, 1000);
+
         }
 
-        // Initialize countdown on load
-        window.onload = startCountdown;
+
+        // Jalankan saat website dibuka
+
+        window.addEventListener(
+            'load',
+            startCountdown
+        );
+
     </script>
+
 </body>
 </html>
+```
